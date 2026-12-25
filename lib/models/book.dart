@@ -1,4 +1,4 @@
-/// One book in the reading log.
+/// หนังสือหนึ่งเล่ม
 class Book {
   Book(this.title, this.pages);
 
